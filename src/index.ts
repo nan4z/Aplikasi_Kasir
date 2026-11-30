@@ -223,8 +223,14 @@ function tambahBarangBaru(
     return false;
   }
 
+  const idBaru: string = buatIdBaru(daftarBarang);
+  if (cariBarangById(daftarBarang, idBaru) !== null) {
+    console.log(`[!] ID barang ${idBaru} sudah terdaftar (duplikasi ID).`);
+    return false;
+  }
+
   const barangBaru: Barang = {
-    id: buatIdBaru(daftarBarang),
+    id: idBaru,
     nama: namaBersih,
     kategori: kategoriBersih,
     satuan: satuanBersih,
