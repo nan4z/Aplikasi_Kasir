@@ -7,12 +7,12 @@
 
     // Environment Settings
     // See also https://aka.ms/tsconfig/module
-    "module": "Node16",
+    "module": "node16",
     "target": "esnext",
     "types": ["node"],
     "esModuleInterop": true,
     "allowArbitraryExtensions": true,
-    "moduleResolution": "Node16",
+    "moduleResolution": "node16",
     // Add "node" here only when @types/node is installed.
     // For Node.js, install @types/node and uncomment:
     // "types": ["node"],
