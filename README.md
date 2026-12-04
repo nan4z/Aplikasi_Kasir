@@ -1,4 +1,20 @@
 # Aplikasi_Kasir
+
+## Menjalankan aplikasi
+
+Kompilasi dan jalankan aplikasi:
+
+```sh
+npm run dev
+```
+
+Atau jalankan langkahnya secara terpisah:
+
+```sh
+npm run build
+npm start
+```
+
 Daftar Anggota & Akun GitHub:
 1. [M. LAZUARDI LAEL EL-QODRI] - [263140701111007] (@LazuardiLael17)
 2. [ILHAM KHOERUL ANWAR] - [263140701111026] (@hamnwarul)
